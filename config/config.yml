@@ -1,0 +1,11 @@
+server:
+  port: ":8000"
+
+# List of microservices the gateway will eventually proxy to
+services:
+  - name: "user-service"
+    # Requests to the gateway starting with this path will be handled
+    route_prefix: "/api/users"
+
+  - name: "job-service"
+    route_prefix: "/api/jobs"
